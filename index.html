@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Mohammed Sednawi</title>
+</head>
+<body>
+
+    <header>
+        <a href="#" class="logo"><span data-i18n="logo">محمد صيدناوي</span></a>
+        <nav class="navigation">
+            <a href="#services" data-i18n="nav_services">الخدمات</a>
+            <a href="#projects" data-i18n="nav_projects">المشاريع</a>
+            <a href="#contact" data-i18n="nav_contact">تواصل</a>
+        </nav>
+        <div class="lang-toggle">
+            <button id="lang-ar" class="lang-btn active" onclick="setLang('ar')">عربي</button>
+            <button id="lang-en" class="lang-btn" onclick="setLang('en')">EN</button>
+        </div>
+    </header>
+
+    <section class="main" id="home">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="hero-content">
+            <p class="hero-badge" data-i18n="hero_badge">أهلاً بك في موقعي الشخصي</p>
+            <h1 class="hero-title"><span data-i18n="hero_name">أنا محمد صيدناوي</span><br><span class="gradient-text" data-i18n="hero_title">تطوير تطبيقات الويب والموبايل</span></h1>
+            <p class="hero-desc" data-i18n="hero_desc">أعمل في بناء البرامج لجعل الحياة أسهل - ماجستير في تقانات الويب</p>
+            <p class="hero-idea" data-i18n="hero_idea">هل لديك فكرة مشروع؟ دعنا نحوّل فكرتك إلى حقيقة معًا</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary" data-i18n="hero_btn">شاهد أعمالي</a>
+                <a href="#contact" class="btn btn-outline" data-i18n="hero_btn2">تواصل معي</a>
+            </div>
+            <div class="social-icons">
+                <a href="https://www.facebook.com/alaeder" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.linkedin.com/in/%D9%85%D8%AD%D9%85%D8%AF-%D8%B5%D9%8A%D8%AF%D9%86%D8%A7%D9%88%D9%8A-0591432b0/" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://github.com/leader007" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+        </div>
+        <a href="#services" class="scroll-down"><i class="fas fa-chevron-down"></i></a>
+    </section>
+
+    <section class="services" id="services">
+        <div class="section-head reveal">
+            <span class="section-tag" data-i18n="services_tag">ما أقدمه</span>
+            <h2 class="section-title" data-i18n="services_title">خدماتي</h2>
+        </div>
+
+        <div class="grid">
+            <div class="card reveal">
+                <div class="icon"><i class="fas fa-pen-fancy"></i></div>
+                <h3 data-i18n="service1_title">كتابة السيناريوهات</h3>
+                <p data-i18n="service1_desc">أبحث وأكتب سيناريوهات لمواضيع بناء البرمجيات والأعمال</p>
+            </div>
+            <div class="card reveal">
+                <div class="icon"><i class="fas fa-graduation-cap"></i></div>
+                <h3 data-i18n="service2_title">تطوير المناهج</h3>
+                <p data-i18n="service2_desc">أطوّر مناهج شاملة لمواضيع تقنية متنوعة لإنتاج برامج رقمية</p>
+            </div>
+            <div class="card reveal">
+                <div class="icon"><i class="fas fa-code"></i></div>
+                <h3 data-i18n="service3_title">تطوير المواقع</h3>
+                <p data-i18n="service3_desc">بناء مواقع وتطبيقات ويب حديثة ومتجاوبة بأحدث التقنيات</p>
+            </div>
+            <div class="card reveal">
+                <div class="icon"><i class="fas fa-mobile-screen"></i></div>
+                <h3 data-i18n="service4_title">تطبيقات الموبايل</h3>
+                <p data-i18n="service4_desc">تطوير تطبيقات موبايل احترافية بأداء عالٍ وتجربة استخدام ممتازة</p>
+            </div>
+        </div>
+
+        <div class="tech-strip reveal">
+            <i class="fab fa-html5"></i>
+            <i class="fab fa-css3-alt"></i>
+            <i class="fab fa-js"></i>
+            <i class="fab fa-react"></i>
+            <i class="fab fa-node-js"></i>
+            <i class="fab fa-flutter"></i>
+            <i class="fab fa-android"></i>
+            <i class="fab fa-apple"></i>
+            <i class="fab fa-php"></i>
+            <i class="fab fa-git-alt"></i>
+        </div>
+    </section>
+
+    <section class="projects" id="projects">
+        <div class="blob blob-3"></div>
+        <div class="blob blob-4"></div>
+        <div class="section-head reveal">
+            <span class="section-tag" data-i18n="projects_tag">معرض الأعمال</span>
+            <h2 class="section-title" data-i18n="projects_title">أعمالي ومشاريعي</h2>
+        </div>
+
+        <div class="filter-bar reveal">
+            <button class="filter-btn active" data-filter="all" data-i18n="filter_all">الكل</button>
+            <button class="filter-btn" data-filter="apps" data-i18n="filter_apps">تطبيقات</button>
+            <button class="filter-btn" data-filter="web" data-i18n="filter_web">مواقع</button>
+            <button class="filter-btn" data-filter="soon" data-i18n="filter_soon">قريباً</button>
+        </div>
+
+        <div class="grid">
+            <div class="project-card reveal" data-category="apps">
+                <div class="project-banner">
+                    <i class="fab fa-android"></i>
+                </div>
+                <div class="project-info">
+                    <p class="project-category"><i class="fab fa-android"></i> <span data-i18n="project1_cat">تطبيق أندرويد</span></p>
+                    <h3 class="project-title" data-i18n="project1_title">تطبيق الماسة موبايل</h3>
+                    <p data-i18n="project1_desc">تطبيق لإدارة الصيدليات بشكل كامل: المخزون، المبيعات، المشتريات، الموردين والعملاء، مع تقارير وإحصائيات مفصلة، وتوافق مع متطلبات الهيئة العامة للضرائب والرسوم.</p>
+                    <a class="more-details" href="https://drive.google.com/file/d/1BXpwaoqoWFZrMy8UXA5xoneRlhRwdZAk/view?usp=sharing" data-i18n="project1_link">تحميل الماسة موبايل</a>
+                </div>
+            </div>
+
+            <div class="project-card reveal" data-category="apps">
+                <div class="project-banner banner-benz">
+                    <i class="fas fa-tv"></i>
+                </div>
+                <div class="project-info">
+                    <p class="project-category"><i class="fas fa-tv"></i> <span data-i18n="project5_cat">IPTV هاتف و شاشة</span></p>
+                    <h3 class="project-title" data-i18n="project5_title">تطبيق BenzTv</h3>
+                    <p data-i18n="project5_desc">استمتع بأفضل تجربة مشاهدة</p>
+                    <a href="#contact" class="more-details" data-i18n="project5_link">للتحميل يرجى التواصل</a>
+                </div>
+            </div>
+
+            <div class="project-card reveal" data-category="apps">
+                <div class="project-banner banner-pharma">
+                    <i class="fas fa-capsules"></i>
+                </div>
+                <div class="project-info">
+                    <p class="project-category"><i class="fas fa-capsules"></i> <span data-i18n="project6_cat">تطبيق شركة</span></p>
+                    <h3 class="project-title" data-i18n="project6_title">شركة ريفا فارما الدوائية</h3>
+                    <p data-i18n="project6_desc">تطبيق يستعرض خدمات شركة ريفا فارما ويعرّف الصيادلة في سوريا بالأشكال الدوائية والمستحضرات والتراكيب الكيميائية</p>
+                </div>
+            </div>
+
+            <div class="project-card reveal" data-category="apps">
+                <div class="project-banner banner-sales">
+                    <i class="fas fa-cash-register"></i>
+                </div>
+                <div class="project-info">
+                    <p class="project-category"><i class="fas fa-cash-register"></i> <span data-i18n="project7_cat">تطبيق مبيعات</span></p>
+                    <h3 class="project-title" data-i18n="project7_title">برنامج مبيعات لشركة أحذية</h3>
+                    <p data-i18n="project7_desc">برنامج مبيعات مخصص لشركة أحذية مع ضبط المستودع وإدخال المواد وجرد البضاعة</p>
+                </div>
+            </div>
+
+            <div class="project-card reveal" data-category="apps web">
+                <div class="project-banner banner-ministry">
+                    <i class="fas fa-landmark"></i>
+                </div>
+                <div class="project-info">
+                    <p class="project-category"><i class="fas fa-landmark"></i> <span data-i18n="project8_cat">موقع و تطبيق</span></p>
+                    <h3 class="project-title" data-i18n="project8_title">أتمتة أعمال وزارة النقل — قطاع المواصلات</h3>
+                    <p data-i18n="project8_desc">موقع ويب وتطبيق لإتمام أعمال وزارة النقل — قطاع المواصلات مع تطبيق أندرويد لتسهيل طلبات المواطنين</p>
+                </div>
+            </div>
+				
+            <div class="project-card reveal" data-category="soon">
+                <div class="project-banner banner-rocket">
+                    <i class="fas fa-rocket"></i>
+                </div>
+                <div class="project-info">
+                    <p class="project-category"><i class="fas fa-rocket"></i> <span data-i18n="project2_cat">الفئة</span></p>
+                    <h3 class="project-title" data-i18n="project2_title">اسم المشروع</h3>
+                    <p data-i18n="project2_desc">سيتم إضافة وصف المشروع هنا</p>
+                </div>
+            </div>
+
+            <div class="project-card reveal" data-category="soon">
+                <div class="project-banner banner-code">
+                    <i class="fas fa-code"></i>
+                </div>
+                <div class="project-info">
+                    <p class="project-category"><i class="fas fa-code"></i> <span data-i18n="project3_cat">الفئة</span></p>
+                    <h3 class="project-title" data-i18n="project3_title">اسم المشروع</h3>
+                    <p data-i18n="project3_desc">سيتم إضافة وصف المشروع هنا</p>
+                </div>
+            </div>
+
+            <div class="project-card reveal" data-category="soon">
+                <div class="project-banner banner-palette">
+                    <i class="fas fa-palette"></i>
+                </div>
+                <div class="project-info">
+                    <p class="project-category"><i class="fas fa-palette"></i> <span data-i18n="project4_cat">الفئة</span></p>
+                    <h3 class="project-title" data-i18n="project4_title">اسم المشروع</h3>
+                    <p data-i18n="project4_desc">سيتم إضافة وصف المشروع هنا</p>
+                </div>
+            </div>
+
+            </div>
+    </section>
+
+    <section class="cta reveal">
+        <div class="cta-inner">
+            <h2 data-i18n="cta_title">هل لديك فكرة مشروع؟</h2>
+            <p data-i18n="cta_desc">دعنا نحوّل فكرتك إلى حقيقة معًا</p>
+            <a href="#contact" class="btn btn-light" data-i18n="cta_btn">ابدأ مشروعك</a>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <div class="section-head reveal">
+            <span class="section-tag" data-i18n="contact_tag">تواصل معي</span>
+            <h2 class="section-title" data-i18n="contact_title">لنعمل معًا</h2>
+        </div>
+
+        <div class="contact-grid">
+            <div class="contact-card reveal">
+                <div class="icon"><i class="fas fa-phone"></i></div>
+                <h3 data-i18n="contact_phone">الهاتف</h3>
+                <a href="tel:+963932201100" class="contact-link">+963932201100</a>
+            </div>
+            <div class="contact-card reveal">
+                <div class="icon"><i class="fas fa-envelope"></i></div>
+                <h3 data-i18n="contact_email">البريد الإلكتروني</h3>
+                <a href="mailto:Mhmsednawi@gmail.com" class="contact-link">Mhmsednawi@gmail.com</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <a href="#home" class="logo"><span data-i18n="logo">محمد صيدناوي</span></a>
+        <p class="footer-text" data-i18n="footer_text">جميع الحقوق محفوظة © <span>محمد صيدناوي</span></p>
+        <div class="social-icons">
+            <a href="https://www.facebook.com/alaeder" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.linkedin.com/in/%D9%85%D8%AD%D9%85%D8%AF-%D8%B5%D9%8A%D8%AF%D9%86%D8%A7%D9%88%D9%8A-0591432b0/" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://github.com/leader007" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        </div>
+    </footer>
+
+    <button id="backToTop" class="back-to-top" onclick="window.scrollTo({ top: 0, behavior: 'smooth' })">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script>
+        const translations = {
+            ar: {
+                title: 'محمد صيدناوي',
+                logo: 'محمد صيدناوي',
+                nav_services: 'الخدمات',
+                nav_projects: 'المشاريع',
+                nav_contact: 'تواصل',
+                hero_badge: 'أهلاً بك في موقعي الشخصي',
+                hero_name: 'أنا محمد صيدناوي',
+                hero_title: 'تطوير تطبيقات الويب والموبايل',
+                hero_desc: 'أعمل في بناء البرامج لجعل الحياة أسهل - ماجستير في تقانات الويب',
+                hero_idea: 'هل لديك فكرة مشروع؟ دعنا نحوّل فكرتك إلى حقيقة معًا',
+                hero_btn: 'شاهد أعمالي',
+                hero_btn2: 'تواصل معي',
+                services_tag: 'ما أقدمه',
+                services_title: 'خدماتي',
+                service1_title: 'كتابة السيناريوهات',
+                service1_desc: 'أبحث وأكتب سيناريوهات لمواضيع بناء البرمجيات والأعمال',
+                service2_title: 'تطوير المناهج',
+                service2_desc: 'أطوّر مناهج شاملة لمواضيع تقنية متنوعة لإنتاج برامج رقمية',
+                service3_title: 'تطوير المواقع',
+                service3_desc: 'بناء مواقع وتطبيقات ويب حديثة ومتجاوبة بأحدث التقنيات',
+                service4_title: 'تطبيقات الموبايل',
+                service4_desc: 'تطوير تطبيقات موبايل احترافية بأداء عالٍ وتجربة استخدام ممتازة',
+                projects_tag: 'معرض الأعمال',
+                projects_title: 'أعمالي ومشاريعي',
+                filter_all: 'الكل',
+                filter_apps: 'تطبيقات',
+                filter_web: 'مواقع',
+                filter_soon: 'قريباً',
+                project1_cat: 'تطبيق أندرويد',
+                project1_title: 'تطبيق الماسة موبايل',
+                project1_desc: 'تطبيق لإدارة الصيدليات بشكل كامل: المخزون، المبيعات، المشتريات، الموردين والعملاء، مع تقارير وإحصائيات مفصلة، وتوافق مع متطلبات الهيئة العامة للضرائب والرسوم.',
+                project1_link: 'تحميل الماسة موبايل',
+                project5_cat: 'IPTV هاتف و شاشة',
+                project5_title: 'تطبيق BenzTv',
+                project5_desc: 'استمتع بأفضل تجربة مشاهدة',
+                project5_link: 'للتحميل يرجى التواصل',
+                project6_cat: 'تطبيق شركة',
+                project6_title: 'شركة ريفا فارما الدوائية',
+                project6_desc: 'تطبيق يستعرض خدمات شركة ريفا فارما ويعرّف الصيادلة في سوريا بالأشكال الدوائية والمستحضرات والتراكيب الكيميائية',
+                project7_cat: 'تطبيق مبيعات',
+                project7_title: 'برنامج مبيعات لشركة أحذية',
+                project7_desc: 'برنامج مبيعات مخصص لشركة أحذية مع ضبط المستودع وإدخال المواد وجرد البضاعة',
+                project8_cat: 'موقع و تطبيق',
+                project8_title: 'أتمتة أعمال وزارة النقل — قطاع المواصلات',
+                project8_desc: 'موقع ويب وتطبيق لإتمام أعمال وزارة النقل — قطاع المواصلات مع تطبيق أندرويد لتسهيل طلبات المواطنين',
+				
+                project2_cat: 'الفئة',
+                project2_title: 'اسم المشروع',
+                project2_desc: 'سيتم إضافة وصف المشروع هنا',
+                project3_cat: 'الفئة',
+                project3_title: 'اسم المشروع',
+                project3_desc: 'سيتم إضافة وصف المشروع هنا',
+                project4_cat: 'الفئة',
+                project4_title: 'اسم المشروع',
+                project4_desc: 'سيتم إضافة وصف المشروع هنا',
+				cta_title: 'هل لديك فكرة مشروع؟',
+                cta_desc: 'دعنا نحوّل فكرتك إلى حقيقة معًا',
+                cta_btn: 'ابدأ مشروعك',
+                contact_tag: 'تواصل معي',
+                contact_title: 'لنعمل معًا',
+                contact_phone: 'الهاتف',
+                contact_email: 'البريد الإلكتروني',
+                footer_text: 'جميع الحقوق محفوظة © <span>محمد صيدناوي</span>'
+            },
+            en: {
+                title: 'Mohammed Sednawi',
+                logo: 'Mohammed Sednawi',
+                nav_services: 'Services',
+                nav_projects: 'Projects',
+                nav_contact: 'Contact',
+                hero_badge: "Welcome to my portfolio",
+                hero_name: "I'm Mohammed Sednawi",
+                hero_title: 'Web & Mobile Application Development',
+                hero_desc: 'I work on building software to make life easier - Master in Web Technologies',
+                hero_idea: "Have a project idea? Let's turn your idea into reality together",
+                hero_btn: 'View My Work',
+                hero_btn2: 'Contact Me',
+                services_tag: 'What I Do',
+                services_title: 'My Services',
+                service1_title: 'Script Writing',
+                service1_desc: 'Research and write scripts for software business building topics',
+                service2_title: 'Curriculum Development',
+                service2_desc: 'Develop complete curricula for various technical topics to produce digital programs',
+                service3_title: 'Web Development',
+                service3_desc: 'Build modern, responsive websites and web apps using the latest technologies',
+                service4_title: 'Mobile Apps',
+                service4_desc: 'Develop professional mobile apps with high performance and great user experience',
+                projects_tag: 'My Work',
+                projects_title: 'Projects',
+                filter_all: 'All',
+                filter_apps: 'Apps',
+                filter_web: 'Websites',
+                filter_soon: 'Coming Soon',
+                project1_cat: 'Android App',
+                project1_title: 'Almassa Mobile App',
+                project1_desc: 'A complete pharmacy management app covering inventory, sales, purchases, suppliers and customers, with detailed reports and statistics, and compliance with tax authority requirements.',
+                project1_link: 'Download Almassa Mobile',
+                project2_cat: 'Category',
+                project2_title: 'Project Name',
+                project2_desc: 'Project description will be added here',
+                project3_cat: 'Category',
+                project3_title: 'Project Name',
+                project3_desc: 'Project description will be added here',
+                project4_cat: 'Category',
+                project4_title: 'Project Name',
+                project4_desc: 'Project description will be added here',
+                project5_cat: 'IPTV Phone & Screen',
+                project5_title: 'BenzTv App',
+                project5_desc: 'Enjoy the best viewing experience',
+                project5_link: 'Contact us to download',
+                project6_cat: 'Company App',
+                project6_title: 'Reva Pharma Pharmaceutical Company',
+                project6_desc: 'An app showcasing Reva Pharma services and educating pharmacists in Syria about pharmaceutical forms, preparations, and chemical compositions',
+                project7_cat: 'Sales App',
+                project7_title: 'Shoe Company Sales Program',
+                project7_desc: 'Custom sales program for a shoe company with warehouse management, materials entry, and inventory counting',
+                project8_cat: 'Website & App',
+                project8_title: 'Transport Ministry Automation — Transport Sector',
+                project8_desc: 'A website and app to automate the Ministry of Transport — Transport Sector work, with an Android app to facilitate citizens requests',
+                cta_title: 'Have a project idea?',
+                cta_desc: "Let's turn your idea into reality together",
+                cta_btn: 'Start Your Project',
+                contact_tag: 'Contact',
+                contact_title: "Let's Work Together",
+                contact_phone: 'Phone',
+                contact_email: 'Email',
+                footer_text: 'Copyrights © <span>Mohammed Sednawi</span>'
+            }
+        };
+
+        function setLang(lang) {
+            document.documentElement.lang = lang;
+            document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+            localStorage.setItem('lang', lang);
+            document.getElementById('lang-ar').classList.toggle('active', lang === 'ar');
+            document.getElementById('lang-en').classList.toggle('active', lang === 'en');
+            applyTranslations(lang);
+        }
+
+        function applyTranslations(lang) {
+            const dict = translations[lang] || translations.en;
+            document.title = dict.title;
+            document.querySelectorAll('[data-i18n]').forEach(function (el) {
+                const key = el.getAttribute('data-i18n');
+                if (dict[key]) {
+                    el.innerHTML = dict[key];
+                }
+            });
+        }
+
+        const header = document.querySelector('header');
+        const backToTop = document.getElementById('backToTop');
+        const sections = document.querySelectorAll('section[id]');
+        const navLinks = document.querySelectorAll('.navigation a');
+        const projectCards = document.querySelectorAll('.project-card');
+        const filterBtns = document.querySelectorAll('.filter-btn');
+
+        function filterProjects(filter) {
+            filterBtns.forEach(function (b) {
+                b.classList.toggle('active', b.dataset.filter === filter);
+            });
+            projectCards.forEach(function (card) {
+                const cats = (card.dataset.category || '').split(' ');
+                const show = filter === 'all' || cats.indexOf(filter) !== -1;
+                card.style.display = show ? '' : 'none';
+            });
+        }
+
+        filterBtns.forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                filterProjects(btn.dataset.filter);
+            });
+        });
+
+        window.addEventListener('scroll', function () {
+            header.classList.toggle('scrolled', window.scrollY > 40);
+            backToTop.classList.toggle('show', window.scrollY > 400);
+            let current = '';
+            sections.forEach(function (s) {
+                if (window.scrollY >= s.offsetTop - 120) current = s.id;
+            });
+            navLinks.forEach(function (a) {
+                a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+            });
+        });
+
+        const observer = new IntersectionObserver(function (entries) {
+            entries.forEach(function (e) {
+                if (e.isIntersecting) {
+                    e.target.classList.add('visible');
+                    observer.unobserve(e.target);
+                }
+            });
+        }, { threshold: 0.15 });
+
+        document.querySelectorAll('.reveal').forEach(function (el) {
+            observer.observe(el);
+        });
+
+        (function init() {
+            const saved = localStorage.getItem('lang');
+            setLang(saved === 'en' ? 'en' : 'ar');
+        })();
+    </script>
+</body>
+</html>
