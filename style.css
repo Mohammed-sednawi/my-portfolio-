@@ -942,3 +942,32 @@ html[dir="ltr"] .whatsapp-float{ right:auto; left:30px; }
   .whatsapp-float{ bottom:20px; right:20px; width:52px; height:52px; font-size:1.5em; }
   #blog .card h3{ min-height:0; }
 }
+
+/* ---------- FINAL IMPROVEMENTS ---------- */
+.card, .project-card{ overflow:hidden; }
+.card h3, .project-title{ word-break:break-word; white-space:normal; overflow:visible; text-overflow:unset; }
+.card p{ word-break:break-word; }
+.grid{ align-items:stretch; }
+.services .grid .card{ display:flex; flex-direction:column; }
+.hero-buttons .btn{ white-space:nowrap; }
+/* WhatsApp float - force visible */
+.whatsapp-float{
+  position:fixed !important; bottom:24px !important; right:24px !important; z-index:9999 !important;
+  width:60px !important; height:60px !important; border-radius:50% !important;
+  background:#25D366 !important; color:#fff !important;
+  display:flex !important; align-items:center !important; justify-content:center !important;
+  font-size:30px !important; text-decoration:none !important;
+  box-shadow:0 12px 30px rgba(37,211,102,.5) !important;
+}
+.whatsapp-float i{ color:#fff !important; }
+html[dir="ltr"] .whatsapp-float{ right:auto !important; left:24px !important; }
+@media(max-width:641px){
+  .hero-title{ font-size:2rem !important; line-height:1.4 !important; }
+  .hero-buttons{ flex-direction:column; }
+  .hero-buttons .btn{ width:100% !important; text-align:center; }
+  .whatsapp-float{ bottom:18px !important; right:18px !important; width:54px !important; height:54px !important; font-size:26px !important; }
+}
+
+/* Banner - Delivery like other projects */
+.banner-delivery{ background:linear-gradient(135deg,#ff6b1a,#ff8c42); }
+.banner-delivery i{ font-size:4.5em; }
